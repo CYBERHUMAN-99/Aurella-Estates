@@ -9,17 +9,9 @@ A responsive luxury real-estate website concept created for the DVL Web Studio p
 - `js/script.js` — mobile navigation, sample property filtering and WhatsApp enquiry flows
 - `assets/images/` — reserved for locally stored project images
 
-## Run locally
-
-1. Extract the project ZIP.
-2. Open the `aurelle-estates` folder in Visual Studio Code.
-3. Open `index.html` with Live Server, or open the HTML file directly in a browser.
-
-The page uses Google Fonts and remotely hosted Unsplash images, so an internet connection is needed for those assets.
-
 ## WhatsApp integration
 
-The demo currently uses the WhatsApp number supplied for this project, formatted for WhatsApp as `2349138270628`.
+The demo currently uses the WhatsApp number supplied for this project, formatted for WhatsApp as `234*******628`.
 
 When adapting this project for a real estate client, replace the number in:
 - `js/script.js` (`whatsappNumber`)
